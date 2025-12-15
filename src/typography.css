@@ -6,109 +6,108 @@
  * Tailwind 会根据你定义的变量自动生成对应的 Utility Class
  */
 @theme {
-    /* ==========================
+  /* ==========================
        颜色 Color
        生成：
          text-brand / bg-brand / border-brand / ring-brand ...
        ========================== */
-    --color-brand: #6366f1;
-    --color-brand-light: #a5b4fc;
-    --color-success: #16a34a;
-    --color-danger: #dc2626;
-    --color-warning: #d97706;
+  --color-brand: #6366f1;
+  --color-brand-light: #a5b4fc;
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --color-warning: #d97706;
 
-    /* ==========================
+  /* ==========================
        字体 Font Family
        生成：
          font-sans / font-title ...
        ========================== */
-    --font-sans: ui-sans-serif, system-ui;
-    --font-title: "Inter", sans-serif;
+  --font-sans: ui-sans-serif, system-ui;
+  --font-title: "Inter", sans-serif;
 
-    /* ==========================
+  /* ==========================
        字号 Font Size
        生成：
          text-xs / text-sm / text-title ...
        ========================== */
-    --text-xs: 0.75rem;
-    --text-sm: 0.875rem;
-    --text-base: 1rem;
-    --text-lg: 1.125rem;
-    --text-title: 1.5rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-title: 1.5rem;
 
-    /* ==========================
+  /* ==========================
        间距 Spacing（padding/margin/gap）
        生成：
          p-4 / m-4 / gap-4 / px-6 ...
        ========================== */
-    --spacing-1: 0.25rem;
-    --spacing-2: 0.5rem;
-    --spacing-4: 1rem;
-    --spacing-6: 1.5rem;
-    --spacing-10: 2.5rem;
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-10: 2.5rem;
 
-    /* ==========================
+  /* ==========================
        边框半径 Border Radius
        生成：
          rounded-sm / rounded-card ...
        ========================== */
-    --radius-sm: 4px;
-    --radius-md: 8px;
-    --radius-lg: 16px;
-    --radius-card: 12px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-card: 12px;
 
-    /* ==========================
+  /* ==========================
        尺寸 Size（宽高）
        生成：
          w-container / h-header ...
        ========================== */
-    --size-container: 1200px;
-    --size-header: 64px;
+  --size-container: 1200px;
+  --size-header: 64px;
 
-    /* ==========================
+  /* ==========================
        断点 Breakpoints
        生成：
          sm:  md:  lg:  xl:
        ========================== */
-    --breakpoint-sm: 640px;
-    --breakpoint-md: 768px;
-    --breakpoint-lg: 1024px;
-    --breakpoint-xl: 1280px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
 
-    /* ==========================
+  /* ==========================
        阴影 Shadow
        生成：
          shadow-card / shadow-large ...
        ========================== */
-    --shadow-card: 0 4px 15px rgba(0,0,0,0.1);
-    --shadow-large: 0 10px 40px rgba(0,0,0,0.15);
+  --shadow-card: 0 4px 15px rgba(0, 0, 0, 0.1);
+  --shadow-large: 0 10px 40px rgba(0, 0, 0, 0.15);
 
-    /* ==========================
+  /* ==========================
        Z-index
        生成：
          z-modal / z-popover ...
        ========================== */
-    --z-modal: 1000;
-    --z-popover: 1100;
+  --z-modal: 1000;
+  --z-popover: 1100;
 
-    /* ==========================
+  /* ==========================
        动画时间 Timing
        生成：
          duration-fast / duration-slow ...
        ========================== */
-    --duration-fast: 150ms;
-    --duration-normal: 300ms;
-    --duration-slow: 600ms;
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 600ms;
 }
 
 /* ----------------------------------------------------------
  * 你也可以继续扩展 @utility 来生成自定义组件类（类似组件化）
  * ---------------------------------------------------------- */
 @utility btn {
-    padding: var(--spacing-2) var(--spacing-4);
-    background: var(--color-brand);
-    color: white;
-    border-radius: var(--radius-md);
-    transition: background var(--duration-normal);
+  padding: var(--spacing-2) var(--spacing-4);
+  background: var(--color-brand);
+  color: white;
+  border-radius: var(--radius-md);
+  transition: background var(--duration-normal);
 }
-
